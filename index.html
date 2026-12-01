@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="POLOSHA — বাঙালির ঐতিহ্যের শাঁখা-পলা, যত্নে বেছে নেওয়া নকশা।">
+<title>POLOSHA — The Art of Bengali Tradition</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Noto+Serif+Bengali:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#241c1b;--wine:#6f272d;--wine2:#8b4144;--gold:#b69a68;--cream:#f8f5ef;--paper:#fdfbf7;--muted:#827a70;--line:#e9e1d5}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:"DM Sans","Noto Serif Bengali",sans-serif;overflow-x:hidden}body:before{content:"";position:fixed;inset:0;pointer-events:none;z-index:20;opacity:.12;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.12'/%3E%3C/svg%3E")}
+a{color:inherit;text-decoration:none}button{font:inherit;cursor:pointer}.container{width:min(1160px,calc(100% - 48px));margin:auto}
+header{height:82px;position:sticky;top:0;z-index:15;background:rgba(253,251,247,.88);backdrop-filter:blur(18px);border-bottom:1px solid rgba(182,154,104,.22)}
+.nav{height:100%;display:flex;align-items:center;justify-content:space-between}.logo{font:600 27px Georgia,serif;letter-spacing:5px;color:var(--wine)}.logo small{display:block;text-align:center;font:10px "Noto Serif Bengali",serif;letter-spacing:2px;color:var(--gold);margin-top:1px}
+.links{display:flex;gap:34px;font-size:13px;color:#625a52}.links a{position:relative}.links a:after{content:"";position:absolute;left:0;bottom:-7px;width:0;height:1px;background:var(--gold);transition:.3s}.links a:hover:after{width:100%}
+.nav-cta,.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:13px 22px;border:1px solid var(--wine);font-size:13px;letter-spacing:.3px;transition:all .3s}.nav-cta{background:var(--wine);color:white}.nav-cta:hover,.btn.primary:hover{background:var(--gold);border-color:var(--gold);color:#fff}.btn.primary{background:var(--wine);color:#fff}.btn.ghost:hover{background:var(--wine);color:#fff}.menu{display:none;background:none;border:0;font-size:25px;color:var(--wine)}
+.hero{min-height:670px;display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:8%;padding:78px 0 92px}.hero-copy{position:relative;z-index:2;animation:rise .9s both}.kicker{font-size:10px;letter-spacing:3px;text-transform:uppercase;color:var(--gold);font-weight:700;display:flex;align-items:center;gap:12px}.kicker:before{content:"";width:32px;height:1px;background:var(--gold)}
+h1,h2,h3,p{margin-top:0}h1{font:500 clamp(42px,5.5vw,68px)/1.23 "Noto Serif Bengali",serif;letter-spacing:-1.4px;margin:24px 0 18px}h1 em{font-style:normal;color:var(--wine)}.lead{max-width:455px;color:var(--muted);font:16px/2 "Noto Serif Bengali",serif;margin-bottom:30px}.actions{display:flex;gap:13px;flex-wrap:wrap}
+.hero-visual{position:relative;animation:fadeIn 1.2s .15s both}.hero-frame{position:relative;padding:14px;background:#eee7db;box-shadow:0 30px 70px #3d2a2017;transform:rotate(1.4deg)}.hero-frame:before{content:"";position:absolute;inset:26px -24px -24px 26px;border:1px solid var(--gold);z-index:-1}.hero-frame img{width:100%;height:490px;display:block;object-fit:cover;object-position:center}.seal{position:absolute;width:112px;height:112px;border-radius:50%;background:var(--wine);color:#f9f1e4;display:grid;place-items:center;text-align:center;right:-35px;bottom:42px;font:12px/1.5 Georgia,serif;letter-spacing:2px;box-shadow:0 12px 35px #48272a40;animation:float 5s ease-in-out infinite}.seal span{font-size:22px;color:#d9bd8a}
+.side-note{position:absolute;left:-54px;bottom:32px;writing-mode:vertical-rl;letter-spacing:3px;color:#9b8c75;font-size:9px}
+.marquee{overflow:hidden;background:var(--wine);color:#f8eee1;padding:15px 0;white-space:nowrap;font:12px Georgia,serif;letter-spacing:3px}.marquee-track{display:inline-flex;gap:38px;animation:marquee 28s linear infinite}.marquee span{color:#d5b77f}
+section{padding:100px 0}.section-head{text-align:center;max-width:650px;margin:0 auto 48px}.eyebrow{font-size:10px;letter-spacing:3px;color:var(--gold);font-weight:700;text-transform:uppercase}.section-head h2,.story h2,.contact h2{font:500 clamp(30px,3.6vw,43px)/1.4 "Noto Serif Bengali",serif;margin:14px 0}.section-head p{font:14px/1.9 "Noto Serif Bengali",serif;color:var(--muted)}
+.values{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.value{padding:34px 30px;border:1px solid var(--line);background:#fffefa;transition:transform .4s,box-shadow .4s}.value:hover{transform:translateY(-8px);box-shadow:0 18px 40px #38291b0d}.value .index{font:italic 28px Georgia,serif;color:var(--gold)}.value h3{font:500 19px "Noto Serif Bengali",serif;margin:15px 0 7px}.value p{font:13px/1.9 "Noto Serif Bengali",serif;color:var(--muted);margin:0}
+.collection{background:#f1ece3;position:relative}.collection:before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 5% 10%,#fff8 0,transparent 35%),radial-gradient(ellipse at 95% 90%,#d9c8aa55 0,transparent 35%);pointer-events:none}.collection .container{position:relative}
+.products{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}.product{background:var(--paper);overflow:hidden;box-shadow:0 8px 28px #3d2a2009;transition:transform .45s,box-shadow .45s}.product:hover{transform:translateY(-9px);box-shadow:0 22px 42px #3d2a201a}.product-photo{overflow:hidden;position:relative}.product-photo img{width:100%;height:320px;display:block;object-fit:cover;transition:transform .8s}.product:hover img{transform:scale(1.07)}.product-photo:after{content:"";position:absolute;inset:0;border:12px solid #ffffff00;transition:border .4s}.product:hover .product-photo:after{border-color:#ffffff20}.product-info{padding:23px}.product-info h3{font:500 18px "Noto Serif Bengali",serif;margin:0 0 7px}.product-info p{font-size:12px;color:var(--muted);margin:0 0 17px}.product-info button{width:100%;padding:12px;border:1px solid var(--line);background:transparent;color:var(--wine);font-size:12px;transition:.25s}.product-info button:hover{background:var(--wine);color:white;border-color:var(--wine)}
+.story{display:grid;grid-template-columns:.95fr 1.05fr;gap:9%;align-items:center}.story-image{position:relative;padding:15px;background:#eee7db}.story-image img{width:100%;height:390px;object-fit:cover;display:block}.story-image:after{content:"";position:absolute;inset:30px -20px -20px 30px;border:1px solid var(--gold);z-index:-1}.story p{font:14px/2 "Noto Serif Bengali",serif;color:var(--muted)}
+.quote{margin-top:25px;border-left:2px solid var(--gold);padding:5px 0 5px 18px;color:var(--wine);font:italic 17px/1.7 Georgia,serif}
+.contact{background:var(--ink);color:#fff;text-align:center;position:relative;overflow:hidden}.contact:before,.contact:after{content:"";position:absolute;width:340px;height:340px;border:1px solid #b69a6833;border-radius:50%;top:-190px;left:-90px}.contact:after{left:auto;top:auto;right:-100px;bottom:-230px;width:440px;height:440px}.contact .container{position:relative;z-index:1}.contact p{max-width:550px;margin:0 auto 28px;color:#c7bdb1;font:14px/2 "Noto Serif Bengali",serif}.contact h2{color:#fff}.contact .btn{border-color:#d3bd96;color:#f5e9d5}.contact .btn:hover{background:#d3bd96;color:var(--ink)}.contact-details{display:flex;justify-content:center;gap:12px;flex-wrap:wrap}.contact-details .btn{margin:0}
+footer{padding:25px 0;color:var(--muted);font-size:11px}.foot{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}.foot strong{font:600 16px Georgia,serif;letter-spacing:3px;color:var(--wine)}
+.reveal{opacity:0;transform:translateY(28px);transition:opacity .8s ease,transform .8s ease}.reveal.visible{opacity:1;transform:translateY(0)}.toast{position:fixed;bottom:22px;left:50%;transform:translate(-50%,20px);background:var(--wine);color:white;padding:13px 20px;font-size:13px;opacity:0;pointer-events:none;transition:.3s;z-index:30}.toast.show{opacity:1;transform:translate(-50%,0)}
+@keyframes rise{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:translateY(0)}}@keyframes fadeIn{from{opacity:0;transform:translateX(20px)}to{opacity:1;transform:translateX(0)}}@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-12px)}}@keyframes marquee{to{transform:translateX(-50%)}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important;transition-duration:.01ms!important}}
+@media(max-width:780px){.container{width:calc(100% - 34px)}header{height:70px}.menu{display:block}.links{display:none;position:absolute;top:69px;left:0;right:0;padding:22px;background:var(--paper);border-bottom:1px solid var(--line);flex-direction:column;gap:20px}.links.open{display:flex}.nav-cta{display:none}.hero{grid-template-columns:1fr;padding:58px 0 75px;gap:50px}.hero-frame img{height:390px}.hero-visual{width:88%;margin:auto}.seal{right:-25px;width:92px;height:92px}.side-note{left:-29px}.values{grid-template-columns:1fr}.products{grid-template-columns:repeat(2,1fr)}.value{padding:26px}.product-photo img{height:300px}section{padding:72px 0}.story{grid-template-columns:1fr;gap:42px}.story-image{width:90%;margin:auto}.story-image img{height:340px}.section-head{margin-bottom:34px}}
+@media(min-width:781px) and (max-width:1000px){.hero{gap:5%}.hero-frame img{height:420px}.products{grid-template-columns:repeat(2,1fr)}.product-photo img{height:300px}}
+@media(max-width:520px){.products{grid-template-columns:1fr}}\n</style>
+</head>
+<body>
+<header><div class="container nav">
+<a class="logo" href="#home">POLOSHA<small>ঐতিহ্যের ছোঁয়া</small></a>
+<button class="menu" id="menu" aria-label="মেনু">☰</button>
+<nav class="links" id="links"><a href="#home">হোম</a><a href="#collection">সংগ্রহ</a><a href="#about">আমাদের কথা</a><a href="#contact">যোগাযোগ</a></nav>
+<a class="nav-cta" href="#contact">অর্ডার সম্পর্কে জানুন ↗</a>
+</div></header>
+<main>
+<div class="container"><section class="hero" id="home">
+<div class="hero-copy"><div class="kicker">A celebration of Bengali heritage</div>
+<h1>ঐতিহ্যের ছোঁয়ায়<br><em>আপনার নিজস্ব সাজ।</em></h1>
+<p class="lead">শাঁখা-পলার চিরচেনা সৌন্দর্য, নকশার সূক্ষ্মতা আর বাঙালিয়ানার মায়া—প্রতিটি বিশেষ মুহূর্তের জন্য বেছে নিন আপনার পছন্দের ডিজাইন।</p>
+<div class="actions"><a class="btn primary" href="#collection">সংগ্রহ দেখুন <span>↗</span></a><a class="btn ghost" href="#about">POLOSHA সম্পর্কে</a></div>
+</div>
+<div class="hero-visual"><div class="side-note">CRAFTED WITH CARE · ROOTED IN TRADITION</div><div class="hero-frame"><img src="assets/hero-handcrafted.jpg" alt="হাতে ধরা ফুলের নকশার সাদা শাঁখা"></div><div class="seal">THE BEAUTY<br>OF <span>✦</span><br>TRADITION</div></div>
+</section></div>
+<div class="marquee"><div class="marquee-track"><span>✦</span> THE ART OF BENGALI TRADITION <span>✦</span> POLOSHA · SHAKHA & POLA <span>✦</span> TIMELESS ELEGANCE <span>✦</span> THE ART OF BENGALI TRADITION <span>✦</span> POLOSHA · SHAKHA & POLA <span>✦</span> TIMELESS ELEGANCE</div></div>
+<section><div class="container"><div class="section-head reveal"><div class="eyebrow">The POLOSHA feeling</div><h2>সৌন্দর্য থাকুক ঐতিহ্যের কাছাকাছি</h2><p>আপনার পছন্দের ডিজাইন খুঁজে পাওয়া থেকে অর্ডারের তথ্য জানা—প্রতিটি ধাপে সহজ ও আন্তরিক অভিজ্ঞতা।</p></div>
+<div class="values"><article class="value reveal"><div class="index">01 /</div><h3>ঐতিহ্যবাহী নকশা</h3><p>বাঙালির চেনা সাজের অনুপ্রেরণায় বেছে নেওয়া শাঁখার ডিজাইন।</p></article><article class="value reveal"><div class="index">02 /</div><h3>পছন্দের প্রতি যত্ন</h3><p>ডিজাইন, মাপ ও উপলভ্যতা সম্পর্কে জেনে নিজের মতো করে বেছে নিন।</p></article><article class="value reveal"><div class="index">03 /</div><h3>সহজ যোগাযোগ</h3><p>অর্ডারের আগে দাম ও অন্যান্য তথ্য জানতে সরাসরি আমাদের মেসেজ করুন।</p></article></div></div></section>
+<section class="collection" id="collection"><div class="container"><div class="section-head reveal"><div class="eyebrow">Curated for you</div><h2>POLOSHA সংগ্রহ</h2><p>আপনার পছন্দের নকশাটি বেছে নিন। দাম, মাপ ও উপলভ্যতা জানতে আমাদের সঙ্গে যোগাযোগ করুন।</p></div>
+<div class="products">
+<article class="product reveal"><div class="product-photo"><img src="assets/floral-carved.jpg" alt="ফুলের নকশা করা শাঁখার সামনের দিক"></div><div class="product-info"><h3>ফুলের কারুকাজ</h3><p>ফুলেল নকশার শাঁখা · দাম জানতে মেসেজ করুন</p><button data-product="ফুলের কারুকাজের শাঁখা">দাম ও বিস্তারিত জানুন ↗</button></div></article>
+<article class="product reveal"><div class="product-photo"><img src="assets/side-detail.jpg" alt="শাঁখার পাশের কারুকাজ"></div><div class="product-info"><h3>পাশের সূক্ষ্ম নকশা</h3><p>কারুকাজের কাছের দৃশ্য · মাপ জানতে যোগাযোগ করুন</p><button data-product="পাশের সূক্ষ্ম নকশার শাঁখা">দাম ও বিস্তারিত জানুন ↗</button></div></article>
+<article class="product reveal"><div class="product-photo"><img src="assets/curved-detail.jpg" alt="শাঁখার বাঁকানো অংশের নকশা"></div><div class="product-info"><h3>এলিগ্যান্ট কার্ভ</h3><p>সুন্দর গঠন ও নকশা · উপলভ্যতা জানতে মেসেজ করুন</p><button data-product="এলিগ্যান্ট কার্ভ শাঁখা">দাম ও বিস্তারিত জানুন ↗</button></div></article>
+<article class="product reveal"><div class="product-photo"><img src="assets/front-detail.jpg" alt="শাঁখার সামনের দিকের জোড়া ফুলের নকশা"></div><div class="product-info"><h3>জোড়া ফুলের নকশা</h3><p>সামনের দিকের কারুকাজ · অর্ডারের তথ্য জানতে যোগাযোগ করুন</p><button data-product="জোড়া ফুলের নকশার শাঁখা">দাম ও বিস্তারিত জানুন ↗</button></div></article>
+</div><p style="text-align:center;color:#81796f;font-size:11px;margin:25px 0 0">এগুলি নমুনা কার্ড। প্রকাশের আগে প্রতিটি পণ্যের আসল ছবি, নাম ও দাম যোগ করুন।</p></div></section>
+<section id="about"><div class="container story">
+<div class="story-image reveal" style="min-height:390px;display:grid;place-items:center;text-align:center;background:linear-gradient(145deg,#eee6d9,#f8f4ed);padding:35px">
+<div style="border:1px solid #b69a68;padding:46px 24px;width:100%">
+<div style="font:600 clamp(34px,5vw,58px) Georgia,serif;letter-spacing:7px;color:#6f272d">POLOSHA</div>
+<div style="font:13px 'Noto Serif Bengali',serif;color:#8b7859;letter-spacing:2px;margin-top:14px">ঐতিহ্যের ছোঁয়া</div>
+<div style="font:24px Georgia,serif;color:#b69a68;margin-top:25px">✦　✦　✦</div>
+</div></div>
+<div class="reveal"><div class="eyebrow">Our story</div><h2>ঐতিহ্য শুধু পরার নয়, অনুভবেরও।</h2><p>শাঁখা-পলা বাঙালির সংস্কৃতি, অনুভূতি ও স্মৃতির সঙ্গে জড়িয়ে থাকা এক বিশেষ ঐতিহ্য। POLOSHA-র ভাবনা—সেই চেনা সৌন্দর্যকে যত্নের সঙ্গে আপনার কাছে পৌঁছে দেওয়া।</p><p>আপনার পছন্দের ডিজাইন, মাপ ও অর্ডার সংক্রান্ত তথ্য জানতে আমাদের সঙ্গে কথা বলুন।</p><div class="quote">A timeless tradition, chosen with love.</div></div>
+</div></section>
+<section class="contact" id="contact"><div class="container reveal"><div class="eyebrow">Let's connect</div><h2>আপনার পছন্দের ডিজাইনটি<br>খুঁজে নিতে যোগাযোগ করুন।</h2><p>দাম, মাপ, উপলভ্যতা ও অর্ডার সম্পর্কে জানতে POLOSHA-র সঙ্গে সরাসরি যোগাযোগ করুন।</p>
+<div class="contact-details">
+<a class="btn" id="whatsapp" href="https://wa.me/919475556905" target="_blank" rel="noopener">WhatsApp-এ মেসেজ করুন ↗</a>
+<a class="btn" href="tel:+919475556905">ফোন: 9475556905</a>
+<a class="btn" href="mailto:poloshabangles@gmail.com">ইমেল: poloshabangles@gmail.com</a>
+</div></div></section>
+</main>
+<footer><div class="container foot"><span><strong>POLOSHA</strong>　© <span id="year"></span> All rights reserved.</span><span>বাঙালির ঐতিহ্যের ছোঁয়া　·　<a href="tel:+919475556905">9475556905</a>　·　<a href="mailto:poloshabangles@gmail.com">poloshabangles@gmail.com</a></span></div></footer>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script>
+// Launch-এর আগে নিজের WhatsApp নম্বরটি country code-সহ বসান; + বা space দেবেন না।
+const WHATSAPP_NUMBER = "919475556905";
+const toast = document.getElementById("toast");
+function messageWhatsApp(message){
+  window.open("https://wa.me/"+WHATSAPP_NUMBER+"?text="+encodeURIComponent(message),"_blank","noopener");
+}
+document.querySelectorAll("[data-product]").forEach(btn=>btn.addEventListener("click",()=>messageWhatsApp("নমস্কার, "+btn.dataset.product+" সম্পর্কে দাম, মাপ ও অর্ডারের তথ্য জানতে চাই।")));
+document.getElementById("whatsapp").addEventListener("click",e=>{e.preventDefault();messageWhatsApp("নমস্কার, POLOSHA-র শাঁখা-পলা সম্পর্কে জানতে চাই।");});
+document.getElementById("year").textContent=new Date().getFullYear();
+const menu=document.getElementById("menu"),links=document.getElementById("links");
+menu.addEventListener("click",()=>{links.classList.toggle("open");menu.textContent=links.classList.contains("open")?"×":"☰";});
+links.querySelectorAll("a").forEach(a=>a.addEventListener("click",()=>{links.classList.remove("open");menu.textContent="☰";}));
+const observer=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add("visible");observer.unobserve(entry.target);}}),{threshold:.12});
+document.querySelectorAll(".reveal").forEach(el=>observer.observe(el));
+</script>
+</body></html>
